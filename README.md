@@ -1,13 +1,13 @@
 <!-- Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0F2027,50:203A43,100:3DDC84&height=260&section=header&text=Umer%20Maher&fontSize=72&fontColor=ffffff&fontAlignY=38&desc=Android%20Developer%20%E2%80%A2%20Kotlin%20%E2%80%A2%20AI%20on%20Mobile&descAlignY=60&descSize=20&animation=fadeIn" width="100%" alt="Umer Maher banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0F2027,50:203A43,100:3DDC84&height=260&section=header&text=Umer%20Maher&fontSize=72&fontColor=ffffff&fontAlignY=38&desc=Android%20Developer%20%E2%80%A2%20Kotlin%20%E2%80%A2%20Agentic%20Dev&descAlignY=60&descSize=20&animation=fadeIn" width="100%" alt="Umer Maher banner"/>
 </p>
 
 <h1 align="center">Hey 👋, I'm Umer</h1>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3DDC84&center=true&vCenter=true&width=650&lines=Native+Android+Developer+%F0%9F%93%B1;Kotlin+%7C+Jetpack+Compose+%7C+Clean+Architecture;Building+AI-powered+Mobile+Apps+%F0%9F%A4%96;Fintech+%26+Banking+Apps+%F0%9F%92%B3" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3DDC84&center=true&vCenter=true&width=650&lines=Native+Android+Developer+%F0%9F%93%B1;Kotlin+%7C+Jetpack+Compose+%7C+Clean+Architecture;Shipping+faster+with+AI+Agents+%F0%9F%A4%96;Fintech+%26+Banking+Apps+%F0%9F%92%B3" alt="Typing SVG" />
   </a>
 </p>
 
@@ -25,12 +25,12 @@
 <tr>
 <td width="60%">
 
-I'm a **Native Android Developer** who loves building apps that move real money and real people — from **digital banking** and **trading** to **live-streaming e-learning** platforms — and now bringing **AI** right into the phone.
+I'm a **Native Android Developer** who loves building apps that move real money and real people — from **digital banking** and **trading** to **live-streaming e-learning** platforms — and I ship faster by working alongside **AI agents**.
 
-- 🤖 Building **AI-powered mobile experiences** with LLMs and on-device ML
+- 🤖 Practicing **agentic development** with AI coding agents and MCP
 - 🧱 I care about **clean architecture**, **readable code** and **smooth UX**
 - 🌱 Exploring **Kotlin Multiplatform** and modern Compose patterns
-- 💬 Ask me about **Android · Kotlin · Jetpack Compose · AI on Mobile · Fintech**
+- 💬 Ask me about **Android · Kotlin · Jetpack Compose · Agentic Dev · Fintech**
 - 📫 Reach me at **umerrasheedmahar@gmail.com**
 
 </td>
@@ -42,21 +42,23 @@ I'm a **Native Android Developer** who loves building apps that move real money 
 
 ---
 
-### 🤖 AI Development for Mobile
+### 🤖 Agentic Development
 
-- 💬 **LLM-powered features** — chat assistants, smart search, summaries and content generation inside Android apps
-- 📱 **On-device AI** — fast, private, offline-capable models running directly on the phone
-- 👁️ **Vision & text ML** — OCR, document scanning, face/object detection and smart input
-- ⚡ **Streaming AI UX in Compose** — real-time responses, loading states and graceful fallbacks
+I build software **with AI agents as teammates** — delegating multi-step work, reviewing what they ship, and keeping humans in control.
+
+- 🧠 **Agentic coding** — planning, building, refactoring and debugging Android features with AI coding agents
+- 🔌 **MCP & tool calling** — connecting agents to APIs, repos, docs and internal tools through Model Context Protocol
+- 🧩 **Custom agent workflows** — reusable skills, prompts and project rules (`CLAUDE.md`, `AGENTS.md`) so agents follow the codebase's conventions
+- 🔁 **Agent-driven automation** — test generation, code reviews, bug triage and CI tasks handled by agents
+- ✅ **Human-in-the-loop** — clear specs in, reviewed and tested code out
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Gemini%20API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Gemini%20Nano-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Firebase%20AI%20Logic-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
-  <img src="https://img.shields.io/badge/OpenAI%20API-412991?style=for-the-badge&logo=openai&logoColor=white"/>
-  <img src="https://img.shields.io/badge/ML%20Kit-34A853?style=for-the-badge&logo=google&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TensorFlow%20Lite-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=google&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Gemini%20in%20Android%20Studio-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MCP-111111?style=for-the-badge&logo=modelcontextprotocol&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Prompt%20Engineering-412991?style=for-the-badge&logo=openai&logoColor=white"/>
 </p>
 
 ---
