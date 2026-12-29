@@ -1,11 +1,13 @@
 <!-- Banner -->
-![Android Cover](https://github.com/user-attachments/assets/c8f4e72d-ae2b-4273-be11-b2f840a8f670)
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0F2027,50:203A43,100:3DDC84&height=260&section=header&text=Umer%20Maher&fontSize=72&fontColor=ffffff&fontAlignY=38&desc=Android%20Developer%20%E2%80%A2%20Kotlin%20%E2%80%A2%20AI%20on%20Mobile&descAlignY=60&descSize=20&animation=fadeIn" width="100%" alt="Umer Maher banner"/>
+</p>
 
-<h1 align="center">Hey 👋, I'm Umer Maher</h1>
+<h1 align="center">Hey 👋, I'm Umer</h1>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3DDC84&center=true&vCenter=true&width=600&lines=Native+Android+Developer+%F0%9F%93%B1;Kotlin+%7C+Jetpack+Compose+%7C+Clean+Architecture;Building+Fintech+%26+Banking+Apps+%F0%9F%92%B3;Turning+complex+flows+into+simple+UX" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3DDC84&center=true&vCenter=true&width=650&lines=Native+Android+Developer+%F0%9F%93%B1;Kotlin+%7C+Jetpack+Compose+%7C+Clean+Architecture;Building+AI-powered+Mobile+Apps+%F0%9F%A4%96;Fintech+%26+Banking+Apps+%F0%9F%92%B3" alt="Typing SVG" />
   </a>
 </p>
 
@@ -23,13 +25,12 @@
 <tr>
 <td width="60%">
 
-I'm a **Native Android Developer** who loves building apps that move real money and real people — from **digital banking** and **forex trading** to **live-streaming e-learning** platforms.
+I'm a **Native Android Developer** who loves building apps that move real money and real people — from **digital banking** and **trading** to **live-streaming e-learning** platforms — and now bringing **AI** right into the phone.
 
-- 🏦 Currently building **digital banking** experiences at **Avanza Solutions**
-- 📈 Previously shipped a **Forex trading app** with TradingView & MT5 integration
+- 🤖 Building **AI-powered mobile experiences** with LLMs and on-device ML
 - 🧱 I care about **clean architecture**, **readable code** and **smooth UX**
 - 🌱 Exploring **Kotlin Multiplatform** and modern Compose patterns
-- 💬 Ask me about **Android · Kotlin · Jetpack Compose · MVVM · Fintech**
+- 💬 Ask me about **Android · Kotlin · Jetpack Compose · AI on Mobile · Fintech**
 - 📫 Reach me at **umerrasheedmahar@gmail.com**
 
 </td>
@@ -41,13 +42,22 @@ I'm a **Native Android Developer** who loves building apps that move real money 
 
 ---
 
-### 💼 Experience
+### 🤖 AI Development for Mobile
 
-| Company | Role | What I worked on |
-|---|---|---|
-| 🏦 **Avanza Solutions** | Native Android Developer | Full app revamp of a digital banking app · unified **1LINK + RAAST** payment flow with server-side channel failover · single **Beneficiary module** (RAAST / IBAN / account) with local cache · **Bill Payment** feature |
-| 📈 **NaqdiGlobal (Gateso)** <br/><sub>Mar 2025 – Sep 2026</sub> | Native Android Developer | Forex trading app in **100% Jetpack Compose** · real-time prices over **WebSockets** · **TradingView SDK** · trade calculations (lot size, margin, P&L, notional) · **MT5** live & demo account management · dynamic KYC forms |
-| 🎓 **The Revotech** <br/><sub>Apr 2023 – Feb 2025</sub> | Native Android Developer | E-learning app with **Agora** live classes, e-commerce, quizzes & digital library · offline-first task manager synced with **Google Calendar** · Stripe, AWS Cognito, social logins |
+- 💬 **LLM-powered features** — chat assistants, smart search, summaries and content generation inside Android apps
+- 📱 **On-device AI** — fast, private, offline-capable models running directly on the phone
+- 👁️ **Vision & text ML** — OCR, document scanning, face/object detection and smart input
+- ⚡ **Streaming AI UX in Compose** — real-time responses, loading states and graceful fallbacks
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Gemini%20API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Gemini%20Nano-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Firebase%20AI%20Logic-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
+  <img src="https://img.shields.io/badge/OpenAI%20API-412991?style=for-the-badge&logo=openai&logoColor=white"/>
+  <img src="https://img.shields.io/badge/ML%20Kit-34A853?style=for-the-badge&logo=google&logoColor=white"/>
+  <img src="https://img.shields.io/badge/TensorFlow%20Lite-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=google&logoColor=white"/>
+</p>
 
 ---
 
